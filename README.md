@@ -125,6 +125,7 @@ Leet Code Submissions
 | [0226-invert-binary-tree](https://github.com/shyam2520/DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0437-path-sum-iii](https://github.com/shyam2520/DSA/tree/main/0437-path-sum-iii/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/shyam2520/DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shyam2520/DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/shyam2520/DSA/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/shyam2520/DSA/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Depth-First Search
@@ -135,6 +136,7 @@ Leet Code Submissions
 | [0399-evaluate-division](https://github.com/shyam2520/DSA/tree/main/0399-evaluate-division/) | Medium |
 | [0437-path-sum-iii](https://github.com/shyam2520/DSA/tree/main/0437-path-sum-iii/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/shyam2520/DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shyam2520/DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/shyam2520/DSA/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/shyam2520/DSA/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shyam2520/DSA/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
@@ -148,6 +150,7 @@ Leet Code Submissions
 | [0226-invert-binary-tree](https://github.com/shyam2520/DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/shyam2520/DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0399-evaluate-division](https://github.com/shyam2520/DSA/tree/main/0399-evaluate-division/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shyam2520/DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/shyam2520/DSA/tree/main/0909-snakes-and-ladders/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/shyam2520/DSA/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shyam2520/DSA/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
@@ -176,6 +179,7 @@ Leet Code Submissions
 | [0226-invert-binary-tree](https://github.com/shyam2520/DSA/tree/main/0226-invert-binary-tree/) | Easy |
 | [0437-path-sum-iii](https://github.com/shyam2520/DSA/tree/main/0437-path-sum-iii/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/shyam2520/DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shyam2520/DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [1361-validate-binary-tree-nodes](https://github.com/shyam2520/DSA/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/shyam2520/DSA/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Two Pointers
@@ -216,6 +220,7 @@ Leet Code Submissions
 | [0424-longest-repeating-character-replacement](https://github.com/shyam2520/DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/shyam2520/DSA/tree/main/0567-permutation-in-string/) | Medium |
 | [0767-reorganize-string](https://github.com/shyam2520/DSA/tree/main/0767-reorganize-string/) | Medium |
+| [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shyam2520/DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [1048-longest-string-chain](https://github.com/shyam2520/DSA/tree/main/1048-longest-string-chain/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shyam2520/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/shyam2520/DSA/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
